@@ -15,7 +15,7 @@
     const DEBUG = false; // set to `true` for debugging
     const RELOAD_DELAY = 15_000
     const ALERT_INTERVAL = 5_000
-    const AUDIO_FILE = "https://www.myinstants.com/media/sounds/tuturu_1.mp3"
+    const AUDIO_FILE = "https://raw.githubusercontent.com/kenpachigo/userscripts/refs/heads/main/assets/audio/alert.mp3"
 
     const logger = (() => {
         const prefix = "[AB Finished Airing Alert]";
